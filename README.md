@@ -1,4 +1,4 @@
-<div align="center">   <img src="figures/meco_logo.png" alt="MECO Logo" width="250"/> </div>
+<div align="center">   <img src="figures/meco_logo.png" alt="MECO Logo" width="150"/> </div>
 
 # MECO: A Multimodal Dataset for Emotion and Cognitive Understanding in Older Adults
 
@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/🧠_Cognition_&_❤️_Emotion-MECO_Dataset-blueviolet" alt="Dataset" />
 </div>
 
+> **MECO V2.0** corrects labeling errors, redefines the emotion prediction tasks, and adds experiments on domain adaptation, multimodal fusion, and joint learning. [Explore V2.0 →](https://github.com/MaitreChen/MECO/tree/v2)
 
 ## 📣 Introduction
 
@@ -33,7 +34,7 @@ For more details and supplementary materials, please visit our official [Project
 
 ### 1. Download
 
-The extracted multimodal feature dataset is available via the following sources:
+**The following feature downloads are for MECO V1.0 only.**
 
 - **Baidu Netdisk**:  
   [https://pan.baidu.com/s/1K7ZkEpt4iseMhsqVE8fiQQ?pwd=b3yj](https://pan.baidu.com/s/1K7ZkEpt4iseMhsqVE8fiQQ?pwd=b3yj)
@@ -71,11 +72,11 @@ This repository provides a highly modular, zero-data-leakage PyTorch framework d
 ### 1. Prerequisites
 The framework has been tested on **Python 3.9.20**. We highly recommend setting up a virtual environment (e.g., via `conda`). 
 
-Clone the repository and install all required dependencies with a single command:
+Clone the `main` branch into a separate V1.0 directory and install its dependencies.
 
 ```bash
-git clone git@github.com:MaitreChen/MECO.git
-cd meco
+git clone --branch main https://github.com/MaitreChen/MECO.git MECO-v1
+cd MECO-v1
 pip install -r requirements.txt
 ```
 
@@ -158,7 +159,7 @@ If you find this dataset and framework useful for your research, please consider
 
 ## 🙏 Acknowledgements
 
-We would like to express our sincere gratitude to [EmoLab](https://emolab-ai.github.io/) for their invaluable support, guidance, and resources throughout the development of this project. Their contributions have been instrumental in bringing the MECO dataset and framework to life!
+We would like to express our sincere gratitude to [CARE Lab](https://emolab-ai.github.io/) for their invaluable support, guidance, and resources throughout the development of this project. Their contributions have been instrumental in bringing the MECO dataset and framework to life!
 
 
 
