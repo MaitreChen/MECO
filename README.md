@@ -2,13 +2,16 @@
 
 # MECO: A Multimodal Dataset for Emotion and Cognitive Understanding in Older Adults
 
+> [!WARNING]
+> **MECO V1.0 is deprecated.** **[🚀 Use MECO V2.0 for new research →](https://github.com/MaitreChen/MECO/tree/v2)**
+>
+> This branch is preserved for reproducing V1.0 results. V2.0 corrects labeling errors, revises the emotion prediction tasks, and adds experiments on domain adaptation, multimodal fusion, and joint learning.
+
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3.9-blue" alt="Python" /> 
   <img src="https://img.shields.io/badge/Made_with_❤️_&_PyTorch-1.13.0-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch" /> 
   <img src="https://img.shields.io/badge/🧠_Cognition_&_❤️_Emotion-MECO_Dataset-blueviolet" alt="Dataset" />
 </div>
-
-> **MECO V2.0** corrects labeling errors, redefines the emotion prediction tasks, and adds experiments on domain adaptation, multimodal fusion, and joint learning. [Explore V2.0 →](https://github.com/MaitreChen/MECO/tree/v2)
 
 ## 📣 Introduction
 
