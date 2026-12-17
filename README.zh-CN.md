@@ -6,7 +6,7 @@
 
 **MECO V2.0** · `v2` · [English](README.md) · [项目网站](https://maitrechen.github.io/meco-page/) · [返回 MECO V1.0](https://github.com/MaitreChen/MECO/tree/main)
 
-[任务定义](#任务定义) · [环境安装](#环境安装) · [数据申请](#数据申请) · [数据集结构](#数据集结构) · [实验指令](#实验指令) · [实验结果](docs/reproduction.md) · [引用](#引用)
+[任务定义](#-任务定义) · [环境安装](#-环境安装) · [数据申请](#-数据申请) · [数据集结构](#-数据集结构) · [实验指令](#-实验指令) · [结果评估](#-结果评估) · [引用](#-引用)
 
 ## 📣 简介
 
@@ -18,7 +18,7 @@
 - **任务定义。** 我们根据受试者自评重新定义了情感三分类和情绪五分类，并将效价和唤醒度分别作为二分类任务。刺激类别仅表示诱发条件。
 - **实验。** 我们扩展了单模态基线，新增跨受试者域适应、多模态融合，以及情绪与认知任务之间的联合学习和方向迁移实验。
 
-<a name="任务定义"></a>
+窗口筛选规则和评估协议详见 [V2.0 版本说明](RELEASE_NOTES.md#zh-cn)。
 
 ## 🎯 任务定义
 
@@ -30,8 +30,6 @@
 | 唤醒度（`arousal`） | 低（1–5）或高（6–9） | ACC |
 | 认知状态分类 | MMSE ≤ 26（15 人，阳性类）或 MMSE > 26（27 人） | UAR |
 | MMSE 分数回归 | 简易精神状态检查量表（MMSE）原始分数 | MAE |
-
-<a name="环境安装"></a>
 
 ## 🔧 环境安装
 
@@ -46,8 +44,6 @@ python -m unittest discover -s tests
 python -m meco --help
 ```
 
-<a name="数据申请"></a>
-
 ## 🔐 数据申请
 
 请使用机构邮箱，按[项目网站的数据申请说明](https://maitrechen.github.io/meco-page/#data-access)联系团队，注明申请 **MECO V2.0**。下表列出各命令读取的模块。V1.0 下载包的特征和划分与本版本不同。仓库不含受试者数据和模型权重。第三方资源见[模型与工具](docs/models.zh-CN.md)。
@@ -59,8 +55,6 @@ python -m meco --help
 | `fusion` | `core.zip`、`fusion.zip` |
 | `cognition` | `core.zip`、`cognition.zip`，使用 `--demo` 时还需 `demographics.zip` |
 | `joint` / `transfer` | `core.zip`、`joint.zip`、`cognition.zip` |
-
-<a name="数据集结构"></a>
 
 ## 📂 数据集结构
 
@@ -138,8 +132,6 @@ python -m meco probe --data data --unit fold1 --feature eeg/handcrafted --task s
 
 成功后终端会显示 `Completed fold1`，并生成 `runs/check/run.json`。试跑下方神经网络模型时，可将 `--unit all` 替换为 `--unit fold1 --smoke`。正式评估时请去掉 `--smoke`。`score` 会读取 `adapt` 的运行设置。
 
-<a name="实验指令"></a>
-
 ## 🧪 实验指令
 
 默认的 **P3** 采用受试者独立五折划分。`--unit all` 运行全部五折，`--unit fold1` 仅运行第一折。**P1** 按受试者分别做时间划分。在 `probe` 或 `fusion` 命令中将 `--unit all` 替换为 `--protocol p1 --unit S1`，即可评估受试者 S1。每次运行请用 `--out` 指定新的输出目录。
@@ -198,15 +190,11 @@ python -m meco transfer --data data --unit all --method ER_to_CR_real --seed 0 -
 - **认知实验。** 对五折指标取平均。认知状态分类查看 `summary["metrics.uar"]["mean"]`，MMSE 分数回归查看 `summary["metrics.mae"]["mean"]`。
 - **联合学习与方向迁移。** 每个随机种子内汇集各折测试受试者的认知预测，`pooled_cognition` 按所选任务给出 UAR 或 MAE。再对各个种子的同一指标取平均。
 
-详见[参考结果](docs/reproduction.md)和[版本说明](RELEASE_NOTES.md)。请勿公开受试者数据及预测结果。
-
-<a name="引用"></a>
-
 ## 📝 引用
 
 **MECO V2.0** · *MECO: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults*
 
-如果您使用了本分支对应的数据集或基准实验，请在论文的方法部分注明 **MECO V2.0**。新版预印本公开后，本节将提供对应的 BibTeX 引用。
+如果您使用了本分支对应的数据集或基准实验，请在论文中注明 **MECO V2.0**。新版预印本公开后，本节将提供对应的 BibTeX 引用。
 
 ## 📜 软件许可
 

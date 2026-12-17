@@ -6,7 +6,7 @@
 
 **MECO V2.0** · `v2` · [简体中文](README.zh-CN.md) · [Project page](https://maitrechen.github.io/meco-page/) · [Original MECO V1.0](https://github.com/MaitreChen/MECO/tree/main)
 
-[Tasks](#tasks) · [Installation](#installation) · [Data access](#data-access) · [Dataset structure](#dataset-structure) · [Experiments](#experiments) · [Results](docs/reproduction.md) · [Citation](#citation)
+[Tasks](#-tasks) · [Installation](#-installation) · [Data access](#-data-access) · [Dataset structure](#-dataset-structure) · [Experiments](#-experiments) · [Evaluation](#-evaluation) · [Citation](#-citation)
 
 ## 📣 Introduction
 
@@ -18,7 +18,7 @@
 - **Task definitions.** We use participants’ self-reports to define three sentiment classes and five emotion classes. We also evaluate valence and arousal as binary tasks. The stimulus category describes the eliciting condition.
 - **Experiments.** We expanded the unimodal baselines and added cross-participant domain adaptation, multimodal fusion, joint learning, and directional transfer between emotion and cognitive status tasks.
 
-<a name="tasks"></a>
+See the [V2.0 release notes](RELEASE_NOTES.md#en) for details on window selection and evaluation protocols.
 
 ## 🎯 Tasks
 
@@ -30,8 +30,6 @@
 | Arousal (`arousal`) | Low (1–5) or high (6–9) | ACC |
 | Cognitive status classification | MMSE ≤ 26 (15 participants, positive class) or MMSE > 26 (27 participants) | UAR |
 | MMSE score regression | Original Mini-Mental State Examination (MMSE) score | MAE |
-
-<a name="installation"></a>
 
 ## 🔧 Installation
 
@@ -46,8 +44,6 @@ python -m unittest discover -s tests
 python -m meco --help
 ```
 
-<a name="data-access"></a>
-
 ## 🔐 Data access
 
 Use your institutional email to contact the team listed under [Data Access](https://maitrechen.github.io/meco-page/#data-access). Request access to **MECO V2.0**. The table lists the modules each command reads. The V1.0 downloads use different features and splits. The repository contains no participant data or model weights. See [models and tools](docs/models.md) for third-party resources.
@@ -59,8 +55,6 @@ Use your institutional email to contact the team listed under [Data Access](http
 | `fusion` | `core.zip`, `fusion.zip` |
 | `cognition` | `core.zip`, `cognition.zip`, plus `demographics.zip` when using `--demo` |
 | `joint` / `transfer` | `core.zip`, `joint.zip`, `cognition.zip` |
-
-<a name="dataset-structure"></a>
 
 ## 📂 Dataset structure
 
@@ -138,8 +132,6 @@ python -m meco probe --data data --unit fold1 --feature eeg/handcrafted --task s
 
 Look for `Completed fold1` and `runs/check/run.json`. For a short test of a neural model below, replace `--unit all` with `--unit fold1 --smoke`. Omit `--smoke` for benchmark results. The `score` command uses the settings from `adapt`.
 
-<a name="experiments"></a>
-
 ## 🧪 Experiments
 
 **P3** (default) uses five participant-independent folds. Use `--unit all` for all folds or `--unit fold1` for a single fold. For **P1** (within-participant temporal splits), replace `--unit all` with `--protocol p1 --unit S1` in a `probe` or `fusion` command to evaluate participant S1. Choose a new `--out` directory for each run.
@@ -198,15 +190,11 @@ Each run writes a summary to `run.json` and metrics to `metrics.json` in each fo
 - **Cognitive status benchmark.** Average the five fold scores. Use `summary["metrics.uar"]["mean"]` for cognitive status classification and `summary["metrics.mae"]["mean"]` for MMSE score regression.
 - **Joint learning and transfer.** For each seed, `pooled_cognition` reports UAR or MAE for the requested tasks after pooling held-out predictions across folds. Average each metric across seeds.
 
-See the [reference results](docs/reproduction.md) and [release notes](RELEASE_NOTES.md). Keep participant data and predictions private.
-
-<a name="citation"></a>
-
 ## 📝 Citation
 
 **MECO V2.0** · *MECO: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults*
 
-If you use the dataset or benchmarks from this branch, please specify **MECO V2.0** in your methods section. The BibTeX entry for the V2.0 paper will be available here when the preprint is public.
+If you use the dataset or benchmarks from this branch, please specify **MECO V2.0** in your work. The BibTeX entry for the V2.0 paper will be available here when the preprint is public.
 
 ## 📜 License
 

@@ -23,6 +23,7 @@ SHA256SUMS.txt
 **/splits/roles.csv
 **/benchmarks/cognition/recordings.json
 
+/docs/reproduction.md
 runs/
 outputs/
 metrics.json
