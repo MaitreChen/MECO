@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meco-benchmarks"
+version = "2.0.0"
+authors = [{name = "MECO Contributors"}]
+license = {file = "LICENSE"}
+description = "MECO multimodal emotion and cognitive status benchmarks"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.26,<2", "scipy>=1.13,<1.14", "scikit-learn==1.5.2", "torch>=1.13,<3", "threadpoolctl>=3.5"]
+
+[project.scripts]
+meco = "meco.cli:main"
+
+[tool.setuptools.package-data]
+"meco.multimodal" = ["*.json"]
+"meco.unimodal" = ["*.json"]
+"meco.joint" = ["*.json"]
+
+[tool.black]
+line-length = 96
+target-version = ["py39"]

@@ -1,0 +1,566 @@
+{
+  "S1": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_dinov2_base",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S10": {
+    "categorical": {
+      "V": "video_dinov2_base",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S11": {
+    "categorical": {
+      "V": "video_dinov2_base",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_dinov2_base",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S12": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_founder"
+    }
+  },
+  "S13": {
+    "categorical": {
+      "V": "fer_mean",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "fer_mean",
+      "E": "eeg_eegpt",
+      "C": "ecg_founder"
+    }
+  },
+  "S14": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S15": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_dinov2_base",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S16": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_founder"
+    },
+    "binary": {
+      "V": "video_dinov2_base",
+      "E": "eeg_eegpt",
+      "C": "ecg_founder"
+    }
+  },
+  "S17": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S18": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_founder"
+    }
+  },
+  "S19": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "fer_mean",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S2": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S20": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "fer_mean",
+      "E": "eeg_eegpt",
+      "C": "ecg_founder"
+    }
+  },
+  "S21": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_founder"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_founder"
+    }
+  },
+  "S22": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "fer_mean",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S23": {
+    "categorical": {
+      "V": "fer_mean",
+      "E": "eeg_eegdino_medium",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_labram",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S24": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S25": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_hubert_base"
+    }
+  },
+  "S26": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S27": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S28": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegdino_medium",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S29": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S3": {
+    "categorical": {
+      "V": "video_dinov2_base",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_founder"
+    }
+  },
+  "S30": {
+    "categorical": {
+      "V": "video_dinov2_base",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_dinov2_base",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S31": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_eegdino_medium",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S32": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S33": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S34": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S35": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_clip_b32",
+      "E": "eeg_cbramod",
+      "C": "ecg_hubert_base"
+    }
+  },
+  "S36": {
+    "categorical": {
+      "V": "fer_mean",
+      "E": "eeg_eegdino_medium",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "fer_mean",
+      "E": "eeg_eegdino_medium",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S37": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_dinov2_base",
+      "E": "eeg_eegpt",
+      "C": "ecg_founder"
+    }
+  },
+  "S38": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_cbramod",
+      "C": "ecg_founder"
+    }
+  },
+  "S39": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_labram",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S4": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_founder"
+    }
+  },
+  "S40": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_dinov2_base",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S41": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_founder"
+    },
+    "binary": {
+      "V": "video_dinov2_base",
+      "E": "eeg_eegdino_medium",
+      "C": "ecg_entropy"
+    }
+  },
+  "S42": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S5": {
+    "categorical": {
+      "V": "video_dinov2_base",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_founder"
+    }
+  },
+  "S6": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_founder"
+    },
+    "binary": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_founder"
+    }
+  },
+  "S7": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S8": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_clip_b32",
+      "E": "eeg_labram",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "S9": {
+    "categorical": {
+      "V": "video_timesformer",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_clip_b32",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "fold1": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_hubert_base"
+    },
+    "binary": {
+      "V": "video_clip_b32",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_hubert_base"
+    }
+  },
+  "fold2": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_cbramod",
+      "C": "ecg_founder"
+    },
+    "binary": {
+      "V": "video_timesformer",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "fold3": {
+    "categorical": {
+      "V": "video_openface_stats",
+      "E": "eeg_signal_jepa",
+      "C": "ecg_entropy"
+    },
+    "binary": {
+      "V": "video_openface_stats",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    }
+  },
+  "fold4": {
+    "categorical": {
+      "V": "video_dinov2_base",
+      "E": "eeg_eegpt",
+      "C": "ecg_ecg_fm"
+    },
+    "binary": {
+      "V": "video_dinov2_base",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_founder"
+    }
+  },
+  "fold5": {
+    "categorical": {
+      "V": "video_clip_b32",
+      "E": "eeg_eegpt",
+      "C": "ecg_entropy"
+    },
+    "binary": {
+      "V": "video_clip_b32",
+      "E": "eeg_handcrafted96",
+      "C": "ecg_ecg_fm"
+    }
+  }
+}

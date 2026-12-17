@@ -1,0 +1,24 @@
+{
+  "batch_size": 256,
+  "alignment_batch_size": 64,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "min_epochs": 60,
+  "max_epochs": 180,
+  "extended_max_epochs": 360,
+  "eval_interval": 10,
+  "patience_epochs": 40,
+  "plateau_relative_tolerance": 0.01,
+  "alignment_weight": 0.3,
+  "pseudo_label_confidence": 0.6,
+  "source_class_balanced_loss": true,
+  "subject_equal_loss": true,
+  "latent_dim": 64,
+  "lr_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ]
+}

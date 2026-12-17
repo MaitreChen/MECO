@@ -1,0 +1,46 @@
+{
+  "categorical": {
+    "projection_dim": 64,
+    "learning_rates": [
+      0.001,
+      0.0003
+    ],
+    "weight_decay": 0.0001,
+    "max_epochs": 50,
+    "patience": 8,
+    "batch_size": 256,
+    "dropout": 0.2,
+    "transformer_layers": 1,
+    "transformer_heads": 2,
+    "transformer_ff_dim": 128,
+    "low_rank": 4,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "regression_loss": "train_target_standardized_MSE"
+  },
+  "binary": {
+    "learning_rates": [
+      0.001,
+      0.0003
+    ],
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "min_epochs": 50,
+    "max_epochs": 1200,
+    "patience": 30,
+    "loss_patience": 30,
+    "min_delta": 1e-05,
+    "projection_dim": 64,
+    "dropout": 0.2,
+    "low_rank": 4,
+    "transformer_layers": 1,
+    "transformer_heads": 2,
+    "transformer_ff_dim": 128,
+    "plateau_window": 30,
+    "plateau_relative_tolerance": 0.005,
+    "fitted_loss": 0.01
+  }
+}
