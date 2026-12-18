@@ -145,16 +145,16 @@ Evaluates cognitive assessment utilizing the MMSE scores. We provide an intuitiv
 
 ## 📝 Citation
 
-If you find this dataset and framework useful for your research, please consider citing our paper:
+For MECO V2.0, use the [V2.0 citation](https://github.com/MaitreChen/MECO/blob/v2/README.md#-citation). For reproducing MECO V1.0, cite the [original preprint](https://arxiv.org/abs/2604.03050v1).
 
-```
+```bibtex
 @article{chen_meco2026,
-      title = {MECO: A Multimodal Dataset for Emotion and Cognitive Understanding in Older Adults},
-      author = {Chen, Hongbin and Li, Jie and Wang, Wei and Song, Siyang and Gu, Xiao and Li, Jianqing and Xiang, Wentao},
-      journal = {arXiv preprint arXiv:2604.03050},
-      doi = {10.48550/ARXIV.2604.03050},
-      url = {[https://arxiv.org/abs/2604.03050](https://arxiv.org/abs/2604.03050)},
-      year = {2026}
+  title = {MECO: A Multimodal Dataset for Emotion and Cognitive Understanding in Older Adults},
+  author = {Chen, Hongbin and Li, Jie and Wang, Wei and Song, Siyang and Gu, Xiao and Li, Jianqing and Xiang, Wentao},
+  journal = {arXiv preprint arXiv:2604.03050v1},
+  doi = {10.48550/arXiv.2604.03050},
+  url = {https://arxiv.org/abs/2604.03050v1},
+  year = {2026}
 }
 ```
 
