@@ -4,7 +4,7 @@
 
 # MECO: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults
 
-**MECO V2.0** · `v2` · [简体中文](README.zh-CN.md) · [Project page](https://maitrechen.github.io/meco-page/) · [Original MECO V1.0](https://github.com/MaitreChen/MECO/tree/main)
+**MECO V2.0** · `v2` · [arXiv v2](https://arxiv.org/abs/2604.03050v2) · [简体中文](README.zh-CN.md) · [Project page](https://maitrechen.github.io/meco-page/) · [Original MECO V1.0](https://github.com/MaitreChen/MECO/tree/main)
 
 [Tasks](#-tasks) · [Installation](#-installation) · [Data access](#-data-access) · [Dataset structure](#-dataset-structure) · [Experiments](#-experiments) · [Evaluation](#-evaluation) · [Citation](#-citation)
 
@@ -194,7 +194,18 @@ Each run writes a summary to `run.json` and metrics to `metrics.json` in each fo
 
 **MECO V2.0** · *MECO: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults*
 
-If you use the dataset or benchmarks from this branch, please specify **MECO V2.0** in your work. The BibTeX entry for the V2.0 paper will be available here when the preprint is public.
+If you use the dataset or benchmarks from this branch, please specify **MECO V2.0** and cite the following preprint.
+
+```bibtex
+@article{chen2026meco,
+  title = {{MECO}: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults},
+  author = {Chen, Hongbin and Zong, Yuan and Li, Jie and Wang, Wei and Liu, Xiaofeng and Song, Siyang and Gu, Xiao and Liu, Chengyu and Li, Jianqing and Xiang, Wentao},
+  journal = {arXiv preprint arXiv:2604.03050},
+  year = {2026},
+  doi = {10.48550/arXiv.2604.03050},
+  url = {https://arxiv.org/abs/2604.03050v2}
+}
+```
 
 ## 📜 License
 

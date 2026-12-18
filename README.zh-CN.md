@@ -4,7 +4,7 @@
 
 # MECO：面向老年人情绪与认知状态理解的多模态数据集与基准
 
-**MECO V2.0** · `v2` · [English](README.md) · [项目网站](https://maitrechen.github.io/meco-page/) · [返回 MECO V1.0](https://github.com/MaitreChen/MECO/tree/main)
+**MECO V2.0** · `v2` · [arXiv v2](https://arxiv.org/abs/2604.03050v2) · [English](README.md) · [项目网站](https://maitrechen.github.io/meco-page/) · [返回 MECO V1.0](https://github.com/MaitreChen/MECO/tree/main)
 
 [任务定义](#-任务定义) · [环境安装](#-环境安装) · [数据申请](#-数据申请) · [数据集结构](#-数据集结构) · [实验指令](#-实验指令) · [结果评估](#-结果评估) · [引用](#-引用)
 
@@ -194,7 +194,18 @@ python -m meco transfer --data data --unit all --method ER_to_CR_real --seed 0 -
 
 **MECO V2.0** · *MECO: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults*
 
-如果您使用了本分支对应的数据集或基准实验，请在论文中注明 **MECO V2.0**。新版预印本公开后，本节将提供对应的 BibTeX 引用。
+如果您使用了本分支的数据集或基准实验，请注明 **MECO V2.0**，并引用以下预印本。
+
+```bibtex
+@article{chen2026meco,
+  title = {{MECO}: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults},
+  author = {Chen, Hongbin and Zong, Yuan and Li, Jie and Wang, Wei and Liu, Xiaofeng and Song, Siyang and Gu, Xiao and Liu, Chengyu and Li, Jianqing and Xiang, Wentao},
+  journal = {arXiv preprint arXiv:2604.03050},
+  year = {2026},
+  doi = {10.48550/arXiv.2604.03050},
+  url = {https://arxiv.org/abs/2604.03050v2}
+}
+```
 
 ## 📜 软件许可
 

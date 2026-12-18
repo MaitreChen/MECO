@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: For MECO V2.0, please cite the corresponding preprint and specify the dataset version.
+title: 'MECO: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults'
+type: software
+version: 2.0.0
+authors:
+- family-names: Chen
+  given-names: Hongbin
+- family-names: Zong
+  given-names: Yuan
+- family-names: Li
+  given-names: Jie
+- family-names: Wang
+  given-names: Wei
+- family-names: Liu
+  given-names: Xiaofeng
+- family-names: Song
+  given-names: Siyang
+- family-names: Gu
+  given-names: Xiao
+- family-names: Liu
+  given-names: Chengyu
+- family-names: Li
+  given-names: Jianqing
+- family-names: Xiang
+  given-names: Wentao
+repository-code: https://github.com/MaitreChen/MECO
+url: https://maitrechen.github.io/meco-page/
+preferred-citation:
+  type: article
+  title: 'MECO: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults'
+  authors:
+  - family-names: Chen
+    given-names: Hongbin
+  - family-names: Zong
+    given-names: Yuan
+  - family-names: Li
+    given-names: Jie
+  - family-names: Wang
+    given-names: Wei
+  - family-names: Liu
+    given-names: Xiaofeng
+  - family-names: Song
+    given-names: Siyang
+  - family-names: Gu
+    given-names: Xiao
+  - family-names: Liu
+    given-names: Chengyu
+  - family-names: Li
+    given-names: Jianqing
+  - family-names: Xiang
+    given-names: Wentao
+  journal: arXiv preprint arXiv:2604.03050v2
+  year: 2026
+  doi: 10.48550/arXiv.2604.03050
+  url: https://arxiv.org/abs/2604.03050v2
