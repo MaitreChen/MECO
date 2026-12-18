@@ -4,7 +4,7 @@
 
 # MECO: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults
 
-**MECO V2.0** · `v2` · [arXiv v2](https://arxiv.org/abs/2604.03050v2) · [简体中文](README.zh-CN.md) · [Project page](https://maitrechen.github.io/meco-page/) · [Original MECO V1.0](https://github.com/MaitreChen/MECO/tree/main)
+**MECO V2.0** · `v2` · [arXiv v2](https://arxiv.org/abs/2604.03050v2) · [简体中文](README.zh-CN.md) · [🤗 Hugging Face](https://huggingface.co/datasets/MiaoMicat/MECO) · [Project page](https://maitrechen.github.io/meco-page/) · [Original MECO V1.0](https://github.com/MaitreChen/MECO/tree/main)
 
 [Tasks](#-tasks) · [Installation](#-installation) · [Data access](#-data-access) · [Dataset structure](#-dataset-structure) · [Experiments](#-experiments) · [Evaluation](#-evaluation) · [Citation](#-citation)
 
@@ -46,7 +46,9 @@ python -m meco --help
 
 ## 🔐 Data access
 
-Use your institutional email to contact the team listed under [Data Access](https://maitrechen.github.io/meco-page/#data-access). Request access to **MECO V2.0**. The table lists the modules each command reads. The V1.0 downloads use different features and splits. The repository contains no participant data or model weights. See [models and tools](docs/models.md) for third-party resources.
+[Download MECO-V2.0.zip from Hugging Face](https://huggingface.co/datasets/MiaoMicat/MECO/resolve/main/MECO-V2.0.zip?download=true) (7.90 GB). The encrypted archive is publicly downloadable without prior approval. To request the **MECO V2.0** extraction password, use your institutional email and follow the [application instructions](https://maitrechen.github.io/meco-page/#data-access). We will email you the password upon approval.
+
+The table lists the modules each command reads. The V1.0 downloads use different features and splits. The repository contains no participant data or model weights. See [models and tools](docs/models.md) for third-party resources.
 
 | Command | Required V2.0 packages |
 | --- | --- |

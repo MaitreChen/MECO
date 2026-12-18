@@ -4,7 +4,7 @@
 
 # MECO：面向老年人情绪与认知状态理解的多模态数据集与基准
 
-**MECO V2.0** · `v2` · [arXiv v2](https://arxiv.org/abs/2604.03050v2) · [English](README.md) · [项目网站](https://maitrechen.github.io/meco-page/) · [返回 MECO V1.0](https://github.com/MaitreChen/MECO/tree/main)
+**MECO V2.0** · `v2` · [arXiv v2](https://arxiv.org/abs/2604.03050v2) · [English](README.md) · [🤗 Hugging Face](https://huggingface.co/datasets/MiaoMicat/MECO) · [项目网站](https://maitrechen.github.io/meco-page/) · [返回 MECO V1.0](https://github.com/MaitreChen/MECO/tree/main)
 
 [任务定义](#-任务定义) · [环境安装](#-环境安装) · [数据申请](#-数据申请) · [数据集结构](#-数据集结构) · [实验指令](#-实验指令) · [结果评估](#-结果评估) · [引用](#-引用)
 
@@ -46,7 +46,9 @@ python -m meco --help
 
 ## 🔐 数据申请
 
-请使用机构邮箱，按[项目网站的数据申请说明](https://maitrechen.github.io/meco-page/#data-access)联系团队，注明申请 **MECO V2.0**。下表列出各命令读取的模块。V1.0 下载包的特征和划分与本版本不同。仓库不含受试者数据和模型权重。第三方资源见[模型与工具](docs/models.zh-CN.md)。
+无需事先申请即可[从 Hugging Face 下载 MECO-V2.0.zip](https://huggingface.co/datasets/MiaoMicat/MECO/resolve/main/MECO-V2.0.zip?download=true)（7.90 GB）。压缩包已加密。请使用机构邮箱，按[项目网站的申请说明](https://maitrechen.github.io/meco-page/#data-access)申请 **MECO V2.0** 解压密码。审核通过后，团队会通过邮件发送密码。
+
+下表列出各命令读取的模块。V1.0 下载包的特征和划分与本版本不同。仓库不含受试者数据和模型权重。第三方资源见[模型与工具](docs/models.zh-CN.md)。
 
 | 命令 | 所需 V2.0 数据包 |
 | --- | --- |
