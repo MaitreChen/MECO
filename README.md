@@ -5,6 +5,8 @@
 > [!WARNING]
 > **MECO V1.0 is deprecated.** **[🚀 Use MECO V2.0 for new research →](https://github.com/MaitreChen/MECO/tree/v2)**
 >
+> [🤗 Hugging Face Dataset](https://huggingface.co/datasets/MiaoMicat/MECO) · [Paper on Hugging Face](https://huggingface.co/papers/2604.03050) · [V2.0 Code](https://github.com/MaitreChen/MECO/tree/v2) · [Project Page](https://maitrechen.github.io/meco-page/)
+>
 > This branch is preserved for reproducing V1.0 results. V2.0 corrects labeling errors, revises the emotion prediction tasks, and adds experiments on domain adaptation, multimodal fusion, and joint learning.
 
 <div align="center">
@@ -37,7 +39,13 @@ For more details and supplementary materials, please visit our official [Project
 
 ### 1. Download
 
-**The following feature downloads are for MECO V1.0 only.**
+**MECO V2.0 (recommended)**
+
+[Get MECO V2.0 on Hugging Face](https://huggingface.co/datasets/MiaoMicat/MECO) and use the [v2 branch](https://github.com/MaitreChen/MECO/tree/v2). You can download the encrypted archive without prior approval. Follow the [data access instructions](https://maitrechen.github.io/meco-page/#data-access) to request the password by email.
+
+**MECO V1.0 (deprecated)**
+
+Use the following downloads only with the `main` branch to reproduce V1.0 results.
 
 - **Baidu Netdisk**:  
   [https://pan.baidu.com/s/1K7ZkEpt4iseMhsqVE8fiQQ?pwd=b3yj](https://pan.baidu.com/s/1K7ZkEpt4iseMhsqVE8fiQQ?pwd=b3yj)
